@@ -3,15 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Aliviatech | Services informatiques à Gatineau et Ottawa</title>
-    <meta name="description" content="Dépannage informatique, réseau, virus et support pour particuliers et PME à Gatineau et Ottawa. Service rapide, à domicile ou à distance.">
+    <title>Aliviatech | Services informatiques, sites web et applications à Gatineau et Ottawa</title>
+    <meta name="description" content="Dépannage informatique, réseau, support pour PME, création de sites web et d'applications à Gatineau et Ottawa. Écrivez-nous par clavardage.">
     <link rel="canonical" href="https://aliviatech.ca/">
     <link rel="alternate" hreflang="fr" href="https://aliviatech.ca/">
     <link rel="alternate" hreflang="en" href="https://aliviatech.ca/en/">
     <link rel="alternate" hreflang="x-default" href="https://aliviatech.ca/">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Aliviatech | Services informatiques à Gatineau et Ottawa">
-    <meta property="og:description" content="Dépannage informatique, réseau, virus et support pour particuliers et PME à Gatineau et Ottawa. Service rapide, à domicile ou à distance.">
+    <meta property="og:title" content="Aliviatech | Services informatiques, sites web et applications à Gatineau et Ottawa">
+    <meta property="og:description" content="Dépannage informatique, réseau, support pour PME, création de sites web et d'applications à Gatineau et Ottawa. Écrivez-nous par clavardage.">
     <meta property="og:url" content="https://aliviatech.ca/">
     <meta property="og:image" content="https://aliviatech.ca/img/hero.webp">
     <meta property="og:locale" content="fr_CA">
@@ -20,30 +20,29 @@
     <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
+    <script src="js/business-chat.js" defer></script>
 </head>
-<body>
+<body id="top">
 <a class="skip-link" href="#main">Aller au contenu</a>
 <header class="site-header">
     <div class="container header-inner">
-        <a class="brand" href="index.html" aria-label="Aliviatech">
+        <a class="brand" href="#top" aria-label="Aliviatech">
             <img src="img/mark.png" alt="" width="160" height="110">
             <span>ALIVIATECH</span>
         </a>
         <nav class="main-nav" id="main-nav" aria-label="Menu">
             <ul>
-                <li><a href="index.html" aria-current="page">Accueil</a></li>
-                <li><a href="a-propos.html">À propos</a></li>
-                <li><a href="particuliers.html">Particuliers</a></li>
-                <li><a href="pme.html">Entreprises</a></li>
-                <li><a href="sites-web.html">Sites web</a></li>
-                <li><a href="tarifs.html">Tarifs</a></li>
-                <li><a href="contact.html">Contact</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#sites-web">Sites web</a></li>
+                <li><a href="#tarifs">Tarifs</a></li>
+                <li><a href="#a-propos">À propos</a></li>
+                <li><a href="#demande">Contact</a></li>
             </ul>
         </nav>
         <div class="header-actions">
             <a class="lang-switch" href="en/" hreflang="en" lang="en" title="English">EN</a>
             <a class="call-mobile" href="tel:+16137005827" aria-label="Appeler 613-700-5827"><svg viewBox="0 -960 960 960" aria-hidden="true"><path d="M798-120q-125 0-247-54.5T329-329Q229-429 174.5-551T120-798q0-18 12-30t30-12h162q14 0 25 9.5t13 22.5l26 140q2 16-1 27t-11 19l-97 98q20 37 47.5 71.5T387-386q31 31 65 57.5t72 48.5l94-94q9-9 23.5-13.5T670-390l138 28q14 4 23 14.5t9 23.5v162q0 18-12 30t-30 12Z"/></svg></a>
-            <a class="btn btn-primary header-cta" href="https://forms.office.com/r/zPe4X3HGW0" target="_blank" rel="noopener">Demander un service</a>
+            <a class="btn btn-primary header-cta" href="#demande">Demander un service</a>
             <button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false" aria-label="Menu"><svg viewBox="0 -960 960 960" aria-hidden="true"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg></button>
         </div>
     </div>
@@ -52,12 +51,12 @@
     <section class="hero">
         <div class="container hero-grid">
             <div>
-                <span class="eyebrow">Services informatiques · Gatineau · Ottawa</span>
+                <span class="eyebrow">Services informatiques · Sites web · Gatineau · Ottawa</span>
                 <h1>La solution rapide, simple et fiable.</h1>
-                <p class="lead">Votre allié technologique au quotidien, à domicile, à distance ou au bureau.</p>
+                <p class="lead">Votre allié technologique au quotidien : dépannage, réseau, support aux entreprises, sites web et applications.</p>
                 <div class="hero-btns">
-                    <a class="btn btn-primary" href="https://forms.office.com/r/zPe4X3HGW0" target="_blank" rel="noopener">Demander un service <svg viewBox="0 -960 960 960" aria-hidden="true"><path d="M647-440H160v-80h487L423-744l57-56 320 320-320 320-57-56 224-224Z"/></svg></a>
-                    <a class="btn btn-outline" href="tarifs.html">Voir les tarifs</a>
+                    <a class="btn btn-primary" href="#demande">Demander un service <svg viewBox="0 -960 960 960" aria-hidden="true"><path d="M647-440H160v-80h487L423-744l57-56 320 320-320 320-57-56 224-224Z"/></svg></a>
+                    <button type="button" class="btn btn-outline" data-open-chat><svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg> Écrire maintenant</button>
                 </div>
                 <p class="hero-phone">Ou appelez-nous : <a href="tel:+16137005827">613-700-5827</a></p>
             </div>
@@ -67,112 +66,304 @@
         </div>
     </section>
 
-    <section class="section section-soft">
+    <section class="section section-soft" id="services">
         <div class="container">
             <div class="section-head center">
                 <h2>Nos services</h2>
-                <p>Que ce soit pour la maison ou pour votre entreprise, nous nous occupons de vos technologies.</p>
+                <p>Pour la maison, pour votre entreprise et pour votre présence en ligne.</p>
             </div>
             <div class="card-grid three">
                 <article class="card">
-                    <img src="img/residential.webp" alt="Aide informatique à domicile" width="900" height="900" loading="lazy">
+                    <img src="img/residential.webp" alt="" width="900" height="900" loading="lazy">
                     <div class="card-body">
                         <h3>Particuliers</h3>
                         <p>Dépannage, virus, Wi-Fi, récupération de données et plus, chez vous ou à distance.</p>
-                        <ul class="check-list">
-                    <li>Dépannage Windows et Mac</li>
-                    <li>Optimisation de performance</li>
-                    <li>Nettoyage virus et logiciels malveillants</li>
-                    <li>Installation et configuration de logiciels</li>
-                </ul>
-                        <a class="card-link" href="particuliers.html">Tous les services aux particuliers <svg viewBox="0 -960 960 960" aria-hidden="true"><path d="M647-440H160v-80h487L423-744l57-56 320 320-320 320-57-56 224-224Z"/></svg></a>
+                        <a class="card-link" href="#particuliers">Voir les services aux particuliers <svg viewBox="0 -960 960 960" aria-hidden="true"><path d="M647-440H160v-80h487L423-744l57-56 320 320-320 320-57-56 224-224Z"/></svg></a>
                     </div>
                 </article>
                 <article class="card">
-                    <img src="img/business.webp" alt="Support informatique pour entreprises" width="900" height="502" loading="lazy">
+                    <img src="img/business.webp" alt="" width="900" height="502" loading="lazy">
                     <div class="card-body">
                         <h3>Entreprises (PME)</h3>
                         <p>Support continu, réseau, Microsoft 365, sauvegardes et systèmes de point de vente.</p>
-                        <ul class="check-list">
-                    <li>Support informatique continu</li>
-                    <li>Configuration Wi-Fi et routeurs</li>
-                    <li>Dépannage de connexion</li>
-                    <li>Installation réseau</li>
-                </ul>
-                        <a class="card-link" href="pme.html">Tous les services aux entreprises <svg viewBox="0 -960 960 960" aria-hidden="true"><path d="M647-440H160v-80h487L423-744l57-56 320 320-320 320-57-56 224-224Z"/></svg></a>
+                        <a class="card-link" href="#entreprises">Voir les services aux entreprises <svg viewBox="0 -960 960 960" aria-hidden="true"><path d="M647-440H160v-80h487L423-744l57-56 320 320-320 320-57-56 224-224Z"/></svg></a>
                     </div>
                 </article>
                 <article class="card">
-                    <img src="img/web.webp" alt="Création de sites web et d'applications" width="900" height="502" loading="lazy">
+                    <img src="img/web.webp" alt="" width="900" height="502" loading="lazy">
                     <div class="card-body">
                         <h3>Sites web et applications</h3>
                         <p>Des sites web modernes et sur mesure, et des systèmes qui simplifient la gestion de votre entreprise.</p>
-                        <ul class="check-list">
-                    <li>Site vitrine</li>
-                    <li>Boutique en ligne</li>
-                    <li>Applications et systèmes de gestion</li>
-                    <li>Hébergement</li>
-                </ul>
-                        <a class="card-link" href="sites-web.html">Découvrir nos sites web et applications <svg viewBox="0 -960 960 960" aria-hidden="true"><path d="M647-440H160v-80h487L423-744l57-56 320 320-320 320-57-56 224-224Z"/></svg></a>
+                        <a class="card-link" href="#sites-web">Voir les sites web et applications <svg viewBox="0 -960 960 960" aria-hidden="true"><path d="M647-440H160v-80h487L423-744l57-56 320 320-320 320-57-56 224-224Z"/></svg></a>
                     </div>
                 </article>
             </div>
         </div>
     </section>
 
-    <section class="section" id="contact">
-        <div class="container">
-        <div class="section-head center">
-            <h2>Besoin d'aide ? Parlons‑en.</h2>
-            <p>Choisissez le moyen qui vous convient. Nous répondons rapidement.</p>
-        </div>
-        <div class="contact-grid">
-            <div class="contact-options">
-                <a class="contact-option primary" href="https://forms.office.com/r/zPe4X3HGW0" target="_blank" rel="noopener">
-                    <span class="icon"><svg viewBox="0 -960 960 960" aria-hidden="true"><path d="M320-240h320v-80H320v80Zm0-160h320v-80H320v80ZM240-80q-33 0-56.5-23.5T160-160v-640q0-33 23.5-56.5T240-880h320l240 240v480q0 33-23.5 56.5T720-80H240Zm280-520v-200H240v640h480v-440H520Z"/></svg></span>
-                    <span><strong>Demander un service</strong>
-                    <span>Remplissez notre formulaire en ligne</span></span>
-                </a>
-                <a class="contact-option" href="tel:+16137005827">
-                    <span class="icon"><svg viewBox="0 -960 960 960" aria-hidden="true"><path d="M798-120q-125 0-247-54.5T329-329Q229-429 174.5-551T120-798q0-18 12-30t30-12h162q14 0 25 9.5t13 22.5l26 140q2 16-1 27t-11 19l-97 98q20 37 47.5 71.5T387-386q31 31 65 57.5t72 48.5l94-94q9-9 23.5-13.5T670-390l138 28q14 4 23 14.5t9 23.5v162q0 18-12 30t-30 12Z"/></svg></span>
-                    <span><strong>613-700-5827</strong>
-                    <span>Appelez-nous directement</span></span>
-                </a>
-                <a class="contact-option" href="mailto:info@aliviatech.ca">
-                    <span class="icon"><svg viewBox="0 -960 960 960" aria-hidden="true"><path d="M160-160q-33 0-56.5-23.5T80-240v-480q0-33 23.5-56.5T160-800h640q33 0 56.5 23.5T880-720v480q0 33-23.5 56.5T800-160H160Zm320-280L160-640v400h640v-400L480-440Zm0-80 320-200H160l320 200Z"/></svg></span>
-                    <span><strong>info@aliviatech.ca</strong>
-                    <span>Écrivez-nous en tout temps</span></span>
-                </a>
+    <section class="section" id="particuliers">
+        <div class="container service-layout">
+            <div class="media">
+                <img src="img/residential.webp" alt="Aide informatique à domicile" width="900" height="900" loading="lazy">
             </div>
-            <div class="qr-card">
-                <h3>Scannez-moi</h3>
-                <img src="img/qr.png" alt="Code QR vers le formulaire de demande de service" width="360" height="360">
-                <p>Ouvrez le formulaire de demande directement sur votre téléphone.</p>
+            <div>
+                <h2>Services aux particuliers</h2>
+                <p class="lead-small">De l'ordinateur lent au Wi-Fi capricieux, on règle vos problèmes informatiques à domicile ou à distance.</p>
+                <ul class="check-list cols-2">
+                    <li>Dépannage Windows et Mac</li>
+                    <li>Optimisation de performance</li>
+                    <li>Nettoyage virus et logiciels malveillants</li>
+                    <li>Installation et configuration de logiciels</li>
+                    <li>Dépannage à distance ou à domicile</li>
+                    <li>Installation et configuration d'ordinateurs, tablettes et téléphones</li>
+                    <li>Réinstallation complète de Windows ou macOS</li>
+                    <li>Récupération de données (disque dur, clé USB, téléphone)</li>
+                    <li>Configuration Wi-Fi et amélioration du réseau à domicile</li>
+                    <li>Installation d'imprimantes et de périphériques</li>
+                    <li>Sauvegarde et sécurisation des données</li>
+                    <li>Assistance pour les comptes Microsoft, Apple et Google</li>
+                    <li>Aide au quotidien (courriels, navigation, etc.)</li>
+                    <li>Conseils d'achat personnalisés</li>
+                    <li>Sécurité familiale et contrôle parental</li>
+                    <li>Maison connectée (caméras, objets connectés)</li>
+                    <li>Nettoyage matériel (poussière, pâte thermique)</li>
+                </ul>
+                <div class="hero-btns">
+                    <a class="btn btn-primary" href="#demande">Demander un service <svg viewBox="0 -960 960 960" aria-hidden="true"><path d="M647-440H160v-80h487L423-744l57-56 320 320-320 320-57-56 224-224Z"/></svg></a>
+                    <button type="button" class="btn btn-outline" data-open-chat data-prefill="Bonjour, j’aimerais parler de : Services aux particuliers"><svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg> Discuter de ce service</button>
+                </div>
             </div>
-        </div>
         </div>
     </section>
+
+    <section class="section section-soft" id="entreprises">
+        <div class="container service-layout reverse">
+            <div class="media">
+                <img src="img/business.webp" alt="Support informatique pour entreprises" width="900" height="502" loading="lazy">
+            </div>
+            <div>
+                <h2>Services aux entreprises (PME)</h2>
+                <p class="lead-small">Un partenaire informatique fiable : support continu, réseau, sauvegardes et systèmes de point de vente.</p>
+                <ul class="check-list cols-2">
+                    <li>Support informatique continu</li>
+                    <li>Configuration Wi-Fi et routeurs</li>
+                    <li>Dépannage de connexion</li>
+                    <li>Installation réseau</li>
+                    <li>Microsoft 365 et Google Workspace</li>
+                    <li>Sauvegarde et récupération de données</li>
+                    <li>Installation de système NAS</li>
+                    <li>Installation de système de point de vente (POS)</li>
+                    <li>Installation et dépannage de caisses enregistreuses</li>
+                    <li>Tous les services aux particuliers inclus</li>
+                </ul>
+                <div class="hero-btns">
+                    <a class="btn btn-primary" href="#demande">Demander un service <svg viewBox="0 -960 960 960" aria-hidden="true"><path d="M647-440H160v-80h487L423-744l57-56 320 320-320 320-57-56 224-224Z"/></svg></a>
+                    <button type="button" class="btn btn-outline" data-open-chat data-prefill="Bonjour, j’aimerais parler de : Services aux entreprises"><svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg> Discuter de ce service</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="sites-web">
+        <div class="container">
+            <div class="hero-grid web-intro">
+                <div>
+                    <span class="eyebrow">Sites web et applications</span>
+                    <h2>Votre entreprise n’est pas encore en ligne ?</h2>
+                    <p class="lead-small">AliviaTech crée des sites web modernes et faits sur mesure, ainsi que des systèmes informatiques qui simplifient la gestion des entreprises.</p>
+                    <p class="lead-small">Aujourd’hui, être visible sur le web, c’est essentiel. C’est là qu’intervient AliviaTech, pour les entrepreneurs, les travailleurs autonomes et les petites entreprises.</p>
+                    <div class="hero-btns">
+                        <button type="button" class="btn btn-primary" data-open-chat><svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg> Écrire maintenant</button>
+                        <a class="btn btn-outline" href="#demande">Demander une soumission</a>
+                    </div>
+                </div>
+                <div class="phone" aria-label="Exemple de discussion">
+                    <div class="phone-head">
+                        <img src="img/mark.png" alt="" width="160" height="110">
+                        <div><strong>AliviaTech</strong><span>Répond par clavardage</span></div>
+                    </div>
+                    <div class="demo" data-demo data-lines="[[&quot;them&quot;, &quot;Bonjour, mon site ne s’affiche pas bien sur téléphone.&quot;], [&quot;us&quot;, &quot;Bonjour ! Envoyez-moi le lien, je regarde ça aujourd’hui.&quot;], [&quot;them&quot;, &quot;Merci, voici le lien. Et pour une boutique en ligne ?&quot;], [&quot;us&quot;, &quot;Avec plaisir, on peut en parler ici.&quot;]]"><p class="demo-note">Exemple de discussion</p></div>
+                    <button type="button" class="composer" data-open-chat><span>Écrivez votre message…</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l16-8-6 16-2.5-6.5z"/></svg></button>
+                </div>
+            </div>
+            <div class="svc-grid">
+                <article class="svc">
+                    <div class="icon"><svg viewBox="0 -960 960 960" aria-hidden="true"><path d="M160-160q-33 0-56.5-23.5T80-240v-480q0-33 23.5-56.5T160-800h640q33 0 56.5 23.5T880-720v480q0 33-23.5 56.5T800-160H160Zm0-80h640v-400H160v400Z"/></svg></div>
+                    <h3>Création de sites web</h3>
+                    <p>Des sites web modernes, rapides et faits sur mesure pour votre entreprise, lisibles sur téléphone et faciles à mettre à jour.</p>
+                    <ul class="tags"><li>Site vitrine</li><li>Boutique en ligne</li><li>Refonte</li><li>Hébergement</li></ul>
+                    <button type="button" class="btn btn-outline" data-open-chat data-prefill="Bonjour, j’aimerais parler de : Création de sites web"><svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg> Discuter de ce service</button>
+                </article>
+                <article class="svc">
+                    <div class="icon"><svg viewBox="0 -960 960 960" aria-hidden="true"><path d="M280-40q-33 0-56.5-23.5T200-120v-720q0-33 23.5-56.5T280-920h400q33 0 56.5 23.5T760-840v720q0 33-23.5 56.5T680-40H280Zm0-200v120h400v-120H280Zm200 100q17 0 28.5-11.5T520-180q0-17-11.5-28.5T480-220q-17 0-28.5 11.5T440-180q0 17 11.5 28.5T480-140ZM280-320h400v-400H280v400Zm0-480h400v-40H280v40Z"/></svg></div>
+                    <h3>Applications et systèmes de gestion</h3>
+                    <p>Des systèmes informatiques personnalisés qui simplifient votre gestion au quotidien. Moins de paperasse, plus de temps pour ce qui compte vraiment.</p>
+                    <ul class="tags"><li>Rendez-vous</li><li>Clients et membres</li><li>Paiements</li><li>Applications mobiles</li></ul>
+                    <button type="button" class="btn btn-outline" data-open-chat data-prefill="Bonjour, j’aimerais parler de : Applications et systèmes de gestion"><svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg> Discuter de ce service</button>
+                </article>
+                <article class="svc">
+                    <div class="icon"><svg viewBox="0 -960 960 960" aria-hidden="true"><path d="M440-120v-80h320v-284q0-117-81.5-198.5T480-764q-117 0-198.5 81.5T200-484v244h-40q-33 0-56.5-23.5T80-320v-80q0-21 10.5-39.5T120-469l3-53q8-68 39.5-126t79-101q47.5-43 109-67T480-840q68 0 129 24t109 66.5Q766-707 797-649t40 126l3 52q19 9 29.5 27t10.5 38v92q0 20-10.5 38T840-249v49q0 33-23.5 56.5T760-120H440Z"/></svg></div>
+                    <h3>Service d’assistance informatique</h3>
+                    <p>Un problème d’ordinateur, de courriel ou de réseau ? On s’en occupe, à distance ou sur place.</p>
+                    <ul class="tags"><li>Dépannage</li><li>Courriels et comptes</li><li>Wi-Fi et réseau</li><li>Sécurité</li></ul>
+                    <button type="button" class="btn btn-outline" data-open-chat data-prefill="Bonjour, j’aimerais parler de : Service d’assistance informatique"><svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg> Discuter de ce service</button>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="section section-soft" id="tarifs">
+        <div class="container">
+            <div class="section-head center">
+                <h2>Tarifs</h2>
+                <p>Des prix clairs et transparents, pour les particuliers comme pour les entreprises.</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="price-card">
+                    <span class="tag">Particuliers et entreprises</span>
+                    <h3>Services ponctuels</h3>
+                    <ul class="price-list">
+                        <li><span class="label">Sur place</span><span class="price">80 – 100 $/h</span></li>
+                        <li><span class="label">À distance</span><span class="price">50 – 70 $/h</span></li>
+                        <li><span class="label">Diagnostic rapide</span><span class="price">Gratuit ou 20 – 30 $</span></li>
+                        <li><span class="label">Réseau domestique<small>Installation complète</small></span><span class="price">100 – 150 $</span></li>
+                        <li><span class="label">Nettoyage virus / malware</span><span class="price">70 – 100 $</span></li>
+                    </ul>
+                    <a class="btn btn-outline" href="#demande">Demander un service</a>
+                </div>
+                <div class="price-card featured">
+                    <span class="tag">Entreprises</span>
+                    <h3>Forfaits PME mensuels</h3>
+                    <ul class="price-list">
+                        <li><span class="label">Mini<small>1 à 3 employés</small></span><span class="price">299 $/mois</span></li>
+                        <li><span class="label">Standard<small>4 à 10 employés</small></span><span class="price">399 – 599 $/mois</span></li>
+                        <li><span class="label">Avancé<small>10 à 15 employés</small></span><span class="price">699 – 999 $/mois</span></li>
+                    </ul>
+                    <button type="button" class="btn btn-primary" data-open-chat data-prefill="Bonjour, j’aimerais parler de : Forfaits PME mensuels"><svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg> Discuter d'un forfait</button>
+                </div>
+            </div>
+            <p class="note">Sites web et applications : prix selon le projet. Écrivez-nous pour une soumission.</p>
+        </div>
+    </section>
+
+    <section class="section" id="etapes">
+        <div class="container">
+            <div class="section-head center">
+                <h2>Comment ça se passe</h2>
+            </div>
+            <ol class="steps">
+                <li><h3>Vous écrivez</h3><p>Par clavardage, courriel ou téléphone, comme vous préférez.</p></li>
+                <li><h3>On fait le point</h3><p>On précise ensemble votre besoin, le délai et le prix.</p></li>
+                <li><h3>C’est fait</h3><p>Votre site, votre application ou votre ordinateur, prêt à utiliser.</p></li>
+            </ol>
+        </div>
+    </section>
+
+    <section class="section section-soft" id="a-propos">
+        <div class="container">
+            <div class="about-grid">
+                <div>
+                    <h2>À propos d'Aliviatech</h2>
+                    <h3>Notre mission</h3>
+                    <p>Aliviatech offre des services informatiques rapides et fiables aux particuliers et aux petites entreprises de Gatineau et d'Ottawa. Nous intervenons pour tous vos besoins technologiques.</p>
+                    <h3>Pourquoi nous ?</h3>
+                    <p>Une approche humaine, des prix transparents et une intervention rapide. Aliviatech est là pour vous accompagner dans votre environnement technologique.</p>
+                </div>
+                <img src="img/about.webp" alt="L'équipe Aliviatech au travail" width="1100" height="600" loading="lazy">
+            </div>
+            <div class="feature-grid" style="margin-top:48px">
+                <div class="feature">
+                    <div class="icon"><svg viewBox="0 -960 960 960" aria-hidden="true"><path d="M40-120v-80h880v80H40Zm120-120q-33 0-56.5-23.5T80-320v-440q0-33 23.5-56.5T160-840h640q33 0 56.5 23.5T880-760v440q0 33-23.5 56.5T800-240H160Zm0-80h640v-440H160v440Z"/></svg></div>
+                    <h3>Dépannage PC et Mac</h3>
+                    <p>Dépannage complet, optimisation de performance et support à distance ou à domicile.</p>
+                </div>
+                <div class="feature">
+                    <div class="icon"><svg viewBox="0 -960 960 960" aria-hidden="true"><path d="M480-120q-42 0-71-29t-29-71q0-42 29-71t71-29q42 0 71 29t29 71q0 42-29 71t-71 29ZM254-346l-84-86q59-59 138.5-93.5T480-560q92 0 171.5 35T790-430l-84 84q-44-44-102-69t-124-25q-66 0-124 25t-102 69ZM84-516 0-600q92-94 215-147t265-53q142 0 265 53t215 147l-84 84q-77-77-178.5-120.5T480-680q-116 0-217.5 43.5T84-516Z"/></svg></div>
+                    <h3>Réseau et maison connectée</h3>
+                    <p>Réseaux performants, configuration de routeurs, caméras et objets connectés.</p>
+                </div>
+                <div class="feature">
+                    <div class="icon"><svg viewBox="0 -960 960 960" aria-hidden="true"><path d="m438-338 226-226-57-57-169 169-84-84-57 57 141 141Zm42 258q-139-35-229.5-159.5T160-516v-244l320-120 320 120v244q0 152-90.5 276.5T480-80Z"/></svg></div>
+                    <h3>Sécurité et données</h3>
+                    <p>Suppression de virus, récupération de données et sauvegardes sécurisées.</p>
+                </div>
+                <div class="feature">
+                    <div class="icon"><svg viewBox="0 -960 960 960" aria-hidden="true"><path d="M80-120v-720h400v160h400v560H80Zm80-80h80v-80h-80v80Zm0-160h80v-80h-80v80Zm0-160h80v-80h-80v80Zm0-160h80v-80h-80v80Zm160 480h80v-80h-80v80Zm0-160h80v-80h-80v80Zm0-160h80v-80h-80v80Zm0-160h80v-80h-80v80Zm160 480h320v-400H480v80h80v80h-80v80h80v80h-80v80Zm160-240v-80h80v80h-80Zm0 160v-80h80v80h-80Z"/></svg></div>
+                    <h3>Solutions d'affaires</h3>
+                    <p>Microsoft 365, systèmes de caisse (POS), sites web et applications sur mesure.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="demande">
+        <div class="container">
+            <div class="section-head center">
+                <h2>Demander un service</h2>
+                <p>Remplissez le formulaire ou écrivez-nous par clavardage. Nous répondons rapidement, ici même.</p>
+            </div>
+            <div class="contact-grid">
+                <form class="request-form" data-contact novalidate>
+                    <label>Type de service
+                        <select name="service"><option value="">Choisissez…</option><option value="Particulier (à domicile ou à distance)">Particulier (à domicile ou à distance)</option><option value="Entreprise (PME)">Entreprise (PME)</option><option value="Site web">Site web</option><option value="Application ou système de gestion">Application ou système de gestion</option><option value="Autre">Autre</option></select></label>
+                    <label>Nom complet
+                        <input name="name" autocomplete="name" maxlength="120" required></label>
+                    <div class="row">
+                        <label>Courriel
+                            <input name="email" type="email" autocomplete="email" maxlength="200"></label>
+                        <label>Téléphone
+                            <input name="phone" type="tel" autocomplete="tel" maxlength="40"></label>
+                    </div>
+                    <p class="hint">Un courriel ou un téléphone suffit.</p>
+                    <label><span>Votre besoin</span>
+                        <textarea name="message" rows="4" maxlength="1900" placeholder="ex. : un site web pour mon entreprise, une application, un problème d’ordinateur…"></textarea></label>
+                    <div class="hp" aria-hidden="true"><input type="text" name="website" tabindex="-1" autocomplete="off"></div>
+                    <button type="submit" class="btn btn-primary">Envoyer ma demande</button>
+                    <p class="form-message" data-contact-msg role="status" aria-live="polite"></p>
+                </form>
+                <div class="contact-options">
+                    <button type="button" class="contact-option primary" data-open-chat>
+                        <span class="icon"><svg class="chat" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></span>
+                        <span><strong>Clavarder sur cette page</strong><span>Réponse ici, sans appel</span></span>
+                    </button>
+                    <a class="contact-option" href="tel:+16137005827">
+                        <span class="icon"><svg viewBox="0 -960 960 960" aria-hidden="true"><path d="M798-120q-125 0-247-54.5T329-329Q229-429 174.5-551T120-798q0-18 12-30t30-12h162q14 0 25 9.5t13 22.5l26 140q2 16-1 27t-11 19l-97 98q20 37 47.5 71.5T387-386q31 31 65 57.5t72 48.5l94-94q9-9 23.5-13.5T670-390l138 28q14 4 23 14.5t9 23.5v162q0 18-12 30t-30 12Z"/></svg></span>
+                        <span><strong>613-700-5827</strong><span>Appeler</span></span>
+                    </a>
+                    <a class="contact-option" href="mailto:info@aliviatech.ca">
+                        <span class="icon"><svg viewBox="0 -960 960 960" aria-hidden="true"><path d="M160-160q-33 0-56.5-23.5T80-240v-480q0-33 23.5-56.5T160-800h640q33 0 56.5 23.5T880-720v480q0 33-23.5 56.5T800-160H160Zm320-280L160-640v400h640v-400L480-440Zm0-80 320-200H160l320 200Z"/></svg></span>
+                        <span><strong>info@aliviatech.ca</strong><span>Écrire un courriel</span></span>
+                    </a>
+                    <div class="area-card">
+                        <strong>Gatineau · Ottawa</strong>
+                        <span>À domicile, en entreprise ou à distance.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <button type="button" class="chat-fab" data-open-chat data-fab aria-label="Clavarder"><svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg><span>Clavarder</span><span class="dot" data-chat-dot hidden></span></button>
+    <div class="chat-panel" data-chat-panel data-mark="img/mark.png" role="dialog" aria-label="AliviaTech" hidden></div>
 </main>
 <footer class="site-footer">
     <div class="container">
         <div class="footer-grid">
             <div class="footer-about">
-                <a class="brand" href="index.html" aria-label="Aliviatech">
+                <a class="brand" href="#top" aria-label="Aliviatech">
                     <img src="img/mark.png" alt="" width="160" height="110" loading="lazy">
                     <span>ALIVIATECH</span>
                 </a>
-                <p>Services informatiques rapides et fiables pour les particuliers et les PME de Gatineau et d'Ottawa.</p>
+                <p>Services informatiques, sites web et applications pour les particuliers et les PME de Gatineau et d'Ottawa.</p>
             </div>
             <div>
                 <h2>Navigation</h2>
                 <ul>
-                    <li><a href="index.html">Accueil</a></li>
-                    <li><a href="a-propos.html">À propos</a></li>
-                    <li><a href="particuliers.html">Particuliers</a></li>
-                    <li><a href="pme.html">Entreprises</a></li>
-                    <li><a href="sites-web.html">Sites web</a></li>
-                    <li><a href="tarifs.html">Tarifs</a></li>
-                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#sites-web">Sites web</a></li>
+                    <li><a href="#tarifs">Tarifs</a></li>
+                    <li><a href="#a-propos">À propos</a></li>
+                    <li><a href="#demande">Contact</a></li>
                 </ul>
             </div>
             <div>
@@ -180,7 +371,7 @@
                 <ul>
                     <li><a href="tel:+16137005827">613-700-5827</a></li>
                     <li><a href="mailto:info@aliviatech.ca">info@aliviatech.ca</a></li>
-                    <li><a href="https://forms.office.com/r/zPe4X3HGW0" target="_blank" rel="noopener">Demander un service</a></li>
+                    <li><button type="button" class="link-btn" data-open-chat>Clavarder avec nous</button></li>
                 </ul>
                 <h2 style="margin-top:22px">Suivez-nous</h2>
                 <ul>
@@ -196,7 +387,7 @@
                     <input type="email" id="footer-email" name="email" placeholder="Votre courriel" required>
                     <button type="submit" class="btn btn-primary">S'inscrire</button>
                 </form>
-                <p class="form-message" role="status" aria-live="polite"></p>
+                <p class="form-message" data-signup-msg role="status" aria-live="polite"></p>
             </div>
         </div>
         <div class="footer-bottom">

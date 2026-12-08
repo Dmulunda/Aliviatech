@@ -845,3 +845,42 @@ button.contact-option { font: inherit; text-align: left; cursor: pointer; width:
     .chat-panel { right: 0; bottom: 0; left: 0; width: auto; max-height: 85vh; border-radius: 20px 20px 0 0; }
 }
 .btn svg[stroke-width] { fill: none; stroke: currentColor; }
+
+/* ===================================================
+   PAGE UNIQUE
+   =================================================== */
+section[id], #top { scroll-margin-top: 84px; }
+.service-layout.reverse { grid-template-columns: 1.1fr 0.9fr; }
+.service-layout.reverse .media { order: 2; }
+.service-layout .lead-small { max-width: none; }
+.web-intro { margin-bottom: 48px; }
+.about-grid h3 { margin-top: 18px; }
+.price-card h3 { font-size: 1.6rem; }
+.link-btn { background: none; border: none; padding: 0; font: inherit; color: var(--text); cursor: pointer; }
+.link-btn:hover { color: var(--cyan-dark); }
+.request-form select {
+    font: inherit;
+    font-weight: 400;
+    color: var(--text);
+    padding: 11px 13px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: #fff;
+    width: 100%;
+}
+.request-form select:focus { outline: 2px solid var(--cyan); border-color: transparent; }
+.contact-grid { grid-template-columns: 1.2fr 1fr; align-items: start; }
+.area-card {
+    padding: 22px 24px;
+    border-radius: var(--radius);
+    background: var(--navy);
+    color: #C9DDEC;
+    display: grid;
+    gap: 4px;
+}
+.area-card strong { color: #fff; font-size: 1.08rem; }
+@media (max-width: 820px) {
+    .service-layout.reverse { grid-template-columns: 1fr; }
+    .service-layout.reverse .media { order: 0; }
+    .contact-grid { grid-template-columns: 1fr; }
+}

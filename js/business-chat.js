@@ -282,6 +282,7 @@
         form.addEventListener('submit', function (e) {
             e.preventDefault();
             var name = form.elements.name.value.trim();
+            var service = form.elements.service ? form.elements.service.value : '';
             var email = form.elements.email.value.trim();
             var phone = form.elements.phone.value.trim();
             if (!name) { note(tx('needName')); form.elements.name.focus(); return; }
@@ -291,7 +292,8 @@
             btn.textContent = tx('sending');
             rpc('submit_business_contact', {
                 p_name: name, p_email: email || null, p_phone: phone || null,
-                p_message: form.elements.message.value.trim() || null, p_lang: lang, p_website: form.elements.website.value
+                p_message: [service ? (lang === 'fr' ? 'Service : ' : 'Service: ') + service : '', form.elements.message.value.trim()].filter(Boolean).join('\n') || null,
+                p_lang: lang, p_website: form.elements.website.value
             }).then(function (res) {
                 btn.disabled = false;
                 btn.textContent = tx('send');
@@ -300,6 +302,32 @@
                 if (typeof res.data === 'string') { setToken(res.data); poll(); }
                 form.reset();
                 note(tx('sent'), true);
+            });
+        });
+    }
+
+    /* ----- Infolettre (pied de page) : arrive aussi dans la boîte de réception ----- */
+    var signup = document.getElementById('signup-form');
+    if (signup) {
+        var smsg = document.querySelector('[data-signup-msg]');
+        signup.addEventListener('submit', function (e) {
+            e.preventDefault();
+            var email = signup.elements.email.value.trim();
+            if (!email) return;
+            var btn = signup.querySelector('button');
+            var label = btn.textContent;
+            btn.disabled = true;
+            btn.textContent = '…';
+            rpc('submit_business_contact', {
+                p_name: email, p_email: email, p_phone: null,
+                p_message: lang === 'fr' ? 'Inscription à l’infolettre' : 'Newsletter sign-up',
+                p_lang: lang, p_website: ''
+            }).then(function (res) {
+                btn.disabled = false;
+                btn.textContent = label;
+                smsg.textContent = res.error ? errorText(res.error) : (lang === 'fr' ? 'Merci ! Inscription réussie.' : 'Thank you! You are signed up.');
+                smsg.className = 'form-message ' + (res.error ? 'err' : 'ok');
+                if (!res.error) signup.reset();
             });
         });
     }
