@@ -43,6 +43,7 @@
         }
     };
     var tx = function (k) { return TXT[lang][k]; };
+    var MARK = '<svg class="av-mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6C17 6 6 16 6 29c0 7 3 13 9 17l-3 12 13-7c2 .5 4 .7 7 .7 15 0 26-10 26-22.7S47 6 32 6z" fill="#1F8A70"/><text x="32" y="40" font-size="26" font-family="Bricolage Grotesque, Arial" font-weight="800" text-anchor="middle" fill="#C9F27B">a</text></svg>';
     var esc = function (s) {
         return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
             return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
@@ -117,11 +118,11 @@
         if (fab) fab.hidden = window.innerWidth < 640;
         if (dot) dot.hidden = true;
         panel.innerHTML =
-            '<div class="chat-head"><img src="' + panel.getAttribute('data-mark') + '" alt="" width="40" height="28">' +
-            '<div><strong>' + esc(tx('title')) + '</strong><span>' + esc(tx('status')) + '</span></div>' +
-            '<button type="button" class="chat-close" aria-label="' + esc(tx('close')) + '">&times;</button></div>' +
-            '<div class="chat-body" data-chat-body></div><div class="chat-foot" data-chat-foot></div>';
-        panel.querySelector('.chat-close').addEventListener('click', closeChat);
+            '<div class="av-chat-head">' + MARK +
+            '<div><div class="av-phone-name">' + esc(tx('title')) + '</div><div class="av-phone-status">' + esc(tx('status')) + '</div></div>' +
+            '<button type="button" class="av-chat-close" aria-label="' + esc(tx('close')) + '">&times;</button></div>' +
+            '<div class="av-chat-body" data-chat-body></div><div class="av-chat-foot" data-chat-foot></div>';
+        panel.querySelector('.av-chat-close').addEventListener('click', closeChat);
         if (token) showConversation(prefill || ''); else showStartForm(prefill || '');
     }
     function closeChat() {
@@ -131,16 +132,16 @@
     }
 
     function showStartForm(prefill) {
-        panel.querySelector('[data-chat-body]').innerHTML = '<p class="chat-hint">' + esc(tx('intro')) + '</p>';
+        panel.querySelector('[data-chat-body]').innerHTML = '<div class="av-chat-hint">' + esc(tx('intro')) + '</div>';
         var foot = panel.querySelector('[data-chat-foot]');
         foot.innerHTML =
-            '<form class="chat-start">' +
+            '<form class="av-chat-start" style="display:grid;gap:8px">' +
             '<input name="name" maxlength="120" autocomplete="name" placeholder="' + esc(tx('name')) + '" aria-label="' + esc(tx('name')) + '">' +
             '<input name="contact" maxlength="200" autocomplete="email" placeholder="' + esc(tx('contact')) + '" aria-label="' + esc(tx('contact')) + '">' +
             '<textarea name="body" rows="2" maxlength="2000" placeholder="' + esc(tx('first')) + '" aria-label="' + esc(tx('first')) + '">' + esc(prefill) + '</textarea>' +
-            '<div class="hp" aria-hidden="true"><input type="text" name="website" tabindex="-1" autocomplete="off"></div>' +
-            '<button type="submit" class="btn btn-primary">' + esc(tx('start')) + '</button>' +
-            '<p class="chat-err" role="status"></p></form>';
+            '<div class="av-hp" aria-hidden="true"><input type="text" name="website" tabindex="-1" autocomplete="off"></div>' +
+            '<button type="submit" class="av-chat-start-btn">' + esc(tx('start')) + '</button>' +
+            '<p class="av-note av-note--err chat-err" role="status" style="font-size:13px"></p></form>';
         var form = foot.querySelector('form');
         form.elements.name.focus({ preventScroll: true });
         form.addEventListener('submit', function (e) {
@@ -169,9 +170,9 @@
     function showConversation(prefill) {
         var foot = panel.querySelector('[data-chat-foot]');
         foot.innerHTML =
-            '<form class="chat-send"><textarea name="body" rows="1" maxlength="2000" placeholder="' + esc(tx('placeholder')) + '" aria-label="' + esc(tx('placeholder')) + '">' + esc(prefill) + '</textarea>' +
+            '<form class="av-chat-send"><textarea name="body" rows="1" maxlength="2000" placeholder="' + esc(tx('placeholder')) + '" aria-label="' + esc(tx('placeholder')) + '">' + esc(prefill) + '</textarea>' +
             '<button type="submit" aria-label="' + esc(tx('start')) + '"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l16-8-6 16-2.5-6.5z"/></svg></button></form>' +
-            '<div class="chat-meta"><span class="chat-err" role="status"></span><button type="button" data-new>' + esc(tx('newChat')) + '</button></div>';
+            '<div class="av-chat-meta"><span class="av-note av-note--err chat-err" role="status" style="font-size:13px"></span><button type="button" data-new>' + esc(tx('newChat')) + '</button></div>';
         var form = foot.querySelector('form');
         var ta = form.querySelector('textarea');
         ta.addEventListener('keydown', function (e) {
@@ -226,11 +227,11 @@
             return new Date(iso).toLocaleTimeString(lang === 'fr' ? 'fr-CA' : 'en-CA', { hour: '2-digit', minute: '2-digit' });
         };
         body.innerHTML = messages.map(function (m) {
-            return '<div class="bub ' + (m.from_owner ? 'bub-us' : 'bub-them') + '">' +
-                (m.from_owner ? '<span class="bub-name">AliviaTech</span>' : '') + '<p>' + esc(m.body) + '</p>' +
-                '<span class="bub-time">' + (m.edited_at ? esc(tx('edited')) + ', ' : '') + fmt(m.created_at) + '</span></div>';
+            return '<div class="av-bub ' + (m.from_owner ? 'av-bub--us' : 'av-bub--them') + '">' +
+                (m.from_owner ? '<span class="av-bub-name">AliviaTech</span>' : '') + '<p>' + esc(m.body) + '</p>' +
+                '<span class="av-bub-time">' + (m.edited_at ? esc(tx('edited')) + ', ' : '') + fmt(m.created_at) + '</span></div>';
         }).join('') + (messages.length && !messages.some(function (m) { return m.from_owner; })
-            ? '<p class="chat-wait">' + esc(tx('waiting')) + '</p>' : '');
+            ? '<p class="av-chat-wait">' + esc(tx('waiting')) + '</p>' : '');
         body.scrollTop = body.scrollHeight;
     }
 
@@ -278,7 +279,7 @@
     var form = document.querySelector('[data-contact]');
     if (form) {
         var msg = form.querySelector('[data-contact-msg]');
-        var note = function (text, ok) { msg.textContent = text; msg.className = 'form-message ' + (ok ? 'ok' : 'err'); };
+        var note = function (text, ok) { msg.textContent = text; msg.className = 'av-note ' + (ok ? 'av-note--ok' : 'av-note--err'); };
         form.addEventListener('submit', function (e) {
             e.preventDefault();
             var name = form.elements.name.value.trim();
@@ -326,7 +327,7 @@
                 btn.disabled = false;
                 btn.textContent = label;
                 smsg.textContent = res.error ? errorText(res.error) : (lang === 'fr' ? 'Merci ! Inscription réussie.' : 'Thank you! You are signed up.');
-                smsg.className = 'form-message ' + (res.error ? 'err' : 'ok');
+                smsg.className = 'av-note ' + (res.error ? 'av-note--err' : 'av-note--ok');
                 if (!res.error) signup.reset();
             });
         });
