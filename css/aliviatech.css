@@ -231,3 +231,20 @@ button:disabled { opacity: .6; cursor: default; }
   .av-in, .av-typing i { animation: none; }
 }
 .av-fab[hidden] { display: none; }
+
+/* Menu to the other pages */
+.av-top { flex-wrap: wrap; gap: 10px 20px; }
+.av-menu { display: flex; gap: 4px; order: 3; width: 100%; overflow-x: auto; scrollbar-width: none; margin: 0 -6px; }
+.av-menu::-webkit-scrollbar { display: none; }
+.av-menu a {
+  flex: none; padding: 7px 12px; border-radius: 999px; text-decoration: none;
+  color: var(--ink); font-weight: 700; font-size: 15px; white-space: nowrap;
+}
+.av-menu a:hover { background: var(--paper); color: var(--green-dark); }
+@media (min-width: 900px) {
+  .av-top { flex-wrap: nowrap; }
+  .av-menu { order: 0; width: auto; margin: 0 0 0 auto; overflow: visible; }
+}
+.av-top > .av-brand { flex: 1 1 0; min-width: 0; }
+.av-top > .av-lang { flex: none; }
+@media (min-width: 900px) { .av-top > .av-brand { flex: 0 1 auto; } }

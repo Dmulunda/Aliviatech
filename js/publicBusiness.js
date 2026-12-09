@@ -114,6 +114,12 @@ const TXT = {
   },
 };
 
+// Menu to the other pages of the site (FR at the root, EN in /en/).
+const MENU = {
+  fr: [['a-propos.html', 'À propos'], ['particuliers.html', 'Particuliers'], ['pme.html', 'Entreprises'], ['tarifs.html', 'Tarifs'], ['contact.html', 'Contact']],
+  en: [['en/about.html', 'About'], ['en/residential.html', 'Residential'], ['en/business.html', 'Business'], ['en/pricing.html', 'Pricing'], ['en/contact.html', 'Contact']],
+};
+
 const LANG_KEY = 'aliviatech-lang';
 const TOKEN_KEY = 'aliviatech-chat-token';
 const LAST_KEY = 'aliviatech-chat-last-id';
@@ -154,6 +160,9 @@ function render() {
     <div class="av-wrap">
       <header class="av-top">
         <a class="av-brand" href="#top" aria-label="AliviaTech">${MARK}<span class="av-brand-text"><span class="av-word">AliviaTech</span><span class="av-slogan">${esc(tx('slogan'))}</span></span></a>
+        <nav class="av-menu" aria-label="Menu">
+          ${MENU[lang].map(([href, label]) => `<a href="${href}">${esc(label)}</a>`).join('')}
+        </nav>
         <div class="av-lang" role="group" aria-label="Langue / Language">
           <button type="button" data-lang="fr" aria-pressed="${lang === 'fr'}">FR</button>
           <button type="button" data-lang="en" aria-pressed="${lang === 'en'}">EN</button>

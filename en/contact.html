@@ -1,6 +1,157 @@
 <!DOCTYPE html>
-<html><head><meta charset="UTF-8"><title>Aliviatech</title>
-<meta name="robots" content="noindex">
-<meta http-equiv="refresh" content="0; url=../cont.html">
-<script>location.replace("../cont.html");</script>
-</head><body><p><a href="../cont.html">Aliviatech</a></p></body></html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact | Aliviatech</title>
+    <meta name="description" content="Reach Aliviatech at 613-700-5827 or info@aliviatech.ca, or send a service request online.">
+    <link rel="canonical" href="https://aliviatech.ca/en/contact.html">
+    <link rel="alternate" hreflang="fr" href="https://aliviatech.ca/contact.html">
+    <link rel="alternate" hreflang="en" href="https://aliviatech.ca/en/contact.html">
+    <link rel="alternate" hreflang="x-default" href="https://aliviatech.ca/contact.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Contact | Aliviatech">
+    <meta property="og:description" content="Reach Aliviatech at 613-700-5827 or info@aliviatech.ca, or send a service request online.">
+    <meta property="og:url" content="https://aliviatech.ca/en/contact.html">
+    <meta property="og:image" content="https://aliviatech.ca/img/hero.webp">
+    <meta property="og:locale" content="en_CA">
+    <meta name="theme-color" content="#0B2D4A">
+    <link rel="icon" type="image/png" href="../favicon.png">
+    <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+    <link rel="stylesheet" href="../style.css">
+    <script src="../script.js" defer></script>
+    <script src="../js/business-chat.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+    <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="Aliviatech">
+            <img src="../img/mark.png" alt="" width="160" height="110">
+            <span>ALIVIATECH</span>
+        </a>
+        <nav class="main-nav" id="main-nav" aria-label="Menu">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="residential.html">Residential</a></li>
+                <li><a href="business.html">Business</a></li>
+                <li><a href="pricing.html">Pricing</a></li>
+                <li><a href="contact.html" aria-current="page">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="header-actions">
+            <a class="lang-switch" href="../contact.html" hreflang="fr" lang="fr" title="Français">FR</a>
+            <a class="call-mobile" href="tel:+16137005827" aria-label="Call 613-700-5827"><svg viewBox="0 -960 960 960" aria-hidden="true"><path d="M798-120q-125 0-247-54.5T329-329Q229-429 174.5-551T120-798q0-18 12-30t30-12h162q14 0 25 9.5t13 22.5l26 140q2 16-1 27t-11 19l-97 98q20 37 47.5 71.5T387-386q31 31 65 57.5t72 48.5l94-94q9-9 23.5-13.5T670-390l138 28q14 4 23 14.5t9 23.5v162q0 18-12 30t-30 12Z"/></svg></a>
+            <a class="btn btn-primary header-cta" href="contact.html#demande">Request service</a>
+            <button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false" aria-label="Menu"><svg viewBox="0 -960 960 960" aria-hidden="true"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg></button>
+        </div>
+    </div>
+</header>
+<main id="main">
+    <section class="page-hero">
+        <div class="container">
+            <h1>Contact us</h1>
+            <p class="lead">Pick whatever works best for you. We reply quickly.</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+        <div class="contact-grid" id="demande">
+            <form class="request-form" data-contact novalidate>
+                <label>Type of service
+                    <select name="service"><option value="">Choose…</option><option value="Residential (at home or remote)">Residential (at home or remote)</option><option value="Business">Business</option><option value="Website">Website</option><option value="App or management system">App or management system</option><option value="Other">Other</option></select></label>
+                <label>Full name
+                    <input name="name" autocomplete="name" maxlength="120" required></label>
+                <div class="row">
+                    <label>Email
+                        <input name="email" type="email" autocomplete="email" maxlength="200"></label>
+                    <label>Phone
+                        <input name="phone" type="tel" autocomplete="tel" maxlength="40"></label>
+                </div>
+                <p class="hint">An email or a phone number is enough.</p>
+                <label><span>What you need</span>
+                    <textarea name="message" rows="4" maxlength="1900" placeholder="e.g. a website for my business, an app, a computer problem…"></textarea></label>
+                <div class="hp" aria-hidden="true"><input type="text" name="website" tabindex="-1" autocomplete="off"></div>
+                <button type="submit" class="btn btn-primary">Send my request</button>
+                <p class="form-message" data-contact-msg role="status" aria-live="polite"></p>
+            </form>
+            <div class="contact-options">
+                <button type="button" class="contact-option primary" data-open-chat>
+                    <span class="icon"><svg class="chat" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></span>
+                    <span><strong>Chat on this page</strong><span>Answers here, no call needed</span></span>
+                </button>
+                <a class="contact-option" href="tel:+16137005827">
+                    <span class="icon"><svg viewBox="0 -960 960 960" aria-hidden="true"><path d="M798-120q-125 0-247-54.5T329-329Q229-429 174.5-551T120-798q0-18 12-30t30-12h162q14 0 25 9.5t13 22.5l26 140q2 16-1 27t-11 19l-97 98q20 37 47.5 71.5T387-386q31 31 65 57.5t72 48.5l94-94q9-9 23.5-13.5T670-390l138 28q14 4 23 14.5t9 23.5v162q0 18-12 30t-30 12Z"/></svg></span>
+                    <span><strong>613-700-5827</strong><span>Call</span></span>
+                </a>
+                <a class="contact-option" href="mailto:info@aliviatech.ca">
+                    <span class="icon"><svg viewBox="0 -960 960 960" aria-hidden="true"><path d="M160-160q-33 0-56.5-23.5T80-240v-480q0-33 23.5-56.5T160-800h640q33 0 56.5 23.5T880-720v480q0 33-23.5 56.5T800-160H160Zm320-280L160-640v400h640v-400L480-440Zm0-80 320-200H160l320 200Z"/></svg></span>
+                    <span><strong>info@aliviatech.ca</strong><span>Send an email</span></span>
+                </a>
+                <div class="area-card">
+                    <strong>Anywhere in the world</strong>
+                    <span>Remotely, or on site depending on where you are.</span>
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
+</main>
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-about">
+                <a class="brand" href="index.html" aria-label="Aliviatech">
+                    <img src="../img/mark.png" alt="" width="160" height="110" loading="lazy">
+                    <span>ALIVIATECH</span>
+                </a>
+                <p>IT services, websites and apps for individuals and businesses, anywhere in the world.</p>
+            </div>
+            <div>
+                <h2>Navigation</h2>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="residential.html">Residential</a></li>
+                    <li><a href="business.html">Business</a></li>
+                    <li><a href="pricing.html">Pricing</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h2>Contact</h2>
+                <ul>
+                    <li><a href="tel:+16137005827">613-700-5827</a></li>
+                    <li><a href="mailto:info@aliviatech.ca">info@aliviatech.ca</a></li>
+                    <li><a href="contact.html#demande">Request service</a></li>
+                    <li><button type="button" class="link-btn" data-open-chat>Chat with us</button></li>
+                </ul>
+                <h2 style="margin-top:22px">Follow us</h2>
+                <ul>
+                    <li><a href="https://www.facebook.com/profile.php?id=61582427879384" target="_blank" rel="noopener">Facebook</a></li>
+                    <li><a href="https://www.instagram.com/aliviatech__/" target="_blank" rel="noopener">Instagram</a></li>
+                </ul>
+            </div>
+            <div>
+                <h2>Stay informed</h2>
+                <p>Get our tips and news.</p>
+                <form id="signup-form" class="signup-form">
+                    <label for="footer-email" class="sr-only">Your email</label>
+                    <input type="email" id="footer-email" name="email" placeholder="Your email" required>
+                    <button type="submit" class="btn btn-primary">Sign up</button>
+                </form>
+                <p class="form-message" data-signup-msg role="status" aria-live="polite"></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>© <span id="year">2026</span> Aliviatech. All rights reserved.</span>
+            <span>Anywhere in the world</span>
+        </div>
+    </div>
+</footer>
+<button type="button" class="chat-fab" data-open-chat data-fab aria-label="Chat"><svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg><span>Chat</span><span class="dot" data-chat-dot hidden></span></button>
+<div class="chat-panel" data-chat-panel data-mark="../img/mark.png" role="dialog" aria-label="AliviaTech" hidden></div>
+</body>
+</html>
