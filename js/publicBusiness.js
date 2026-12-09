@@ -187,7 +187,7 @@ function render() {
         <div class="av-phone" aria-label="${esc(tx('demoNote'))}">
           <div class="av-phone-head">
             ${MARK}
-            <div><div class="av-phone-name">AliviaTech</div><div class="av-phone-status">${esc(tx('online'))}</div></div>
+            <div><div class="av-phone-status">${esc(tx('online'))}</div></div>
           </div>
           <div class="av-demo" data-demo><p class="av-demo-note">${esc(tx('demoNote'))}</p></div>
           <button type="button" class="av-composer" data-open-chat><span>${esc(tx('composer'))}</span><span>${ICONS.send}</span></button>
@@ -352,7 +352,7 @@ function openChat(prefill = '') {
   p.innerHTML = `
     <div class="av-chat-head">
       ${MARK}
-      <div><div class="av-phone-name">${esc(tx('chatTitle'))}</div><div class="av-phone-status">${esc(tx('online'))}</div></div>
+      <div><div class="av-phone-status">${esc(tx('online'))}</div></div>
       <button type="button" class="av-chat-close" data-chat-close aria-label="${esc(tx('chatClose'))}">&times;</button>
     </div>
     <div class="av-chat-body" data-chat-body></div>

@@ -119,7 +119,7 @@
         if (dot) dot.hidden = true;
         panel.innerHTML =
             '<div class="av-chat-head">' + MARK +
-            '<div><div class="av-phone-name">' + esc(tx('title')) + '</div><div class="av-phone-status">' + esc(tx('status')) + '</div></div>' +
+            '<div><div class="av-phone-status">' + esc(tx('status')) + '</div></div>' +
             '<button type="button" class="av-chat-close" aria-label="' + esc(tx('close')) + '">&times;</button></div>' +
             '<div class="av-chat-body" data-chat-body></div><div class="av-chat-foot" data-chat-foot></div>';
         panel.querySelector('.av-chat-close').addEventListener('click', closeChat);
