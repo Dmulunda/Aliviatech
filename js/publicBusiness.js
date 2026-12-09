@@ -138,7 +138,7 @@ const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '
 const reducedMotion = () => window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
 
 const MARK = '<img class="av-mark" src="img/mark.png" alt="" width="160" height="111" />';
-const LOGO = '<img class="av-logo" src="img/logo.png" alt="Aliviatech" width="983" height="220" />';
+const LOGO = '<img class="av-logo" src="img/mark.png" alt="Aliviatech" width="160" height="111" />';
 const ICONS = {
   web: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2.5"/><path d="M3 8.5h18M7.5 21h9M12 18v3"/></svg>',
   app: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>',
