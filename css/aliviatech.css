@@ -250,6 +250,6 @@ button:disabled { opacity: .6; cursor: default; }
 @media (min-width: 900px) { .av-top > .av-brand { flex: 0 1 auto; } }
 
 /* Aliviatech logo (AT mark + name) */
-.av-logo { display: block; height: 44px; width: auto; max-width: 100%; }
-@media (min-width: 900px) { .av-logo { height: 50px; } }
+.av-logo { display: block; height: 30px; width: auto; max-width: 100%; }
+@media (min-width: 900px) { .av-logo { height: 34px; } }
 img.av-mark { object-fit: contain; }

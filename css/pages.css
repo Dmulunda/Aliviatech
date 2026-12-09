@@ -137,5 +137,5 @@
 .pg-foot-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 20px; padding-top: 20px; padding-bottom: 28px; border-top: 1px solid #2F3C44; color: #8FA19B; font-size: 14px; }
 
 /* logo in the dark footer: on a white chip so the navy stays readable */
-.pg-foot-logo { display: inline-block; background: var(--paper); border-radius: 16px; padding: 10px 16px; }
-.pg-foot-logo img { display: block; height: 38px; width: auto; }
+.pg-foot-logo { display: inline-block; background: var(--paper); border-radius: 12px; padding: 8px 12px; }
+.pg-foot-logo img { display: block; height: 28px; width: auto; }
