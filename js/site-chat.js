@@ -43,7 +43,7 @@
         }
     };
     var tx = function (k) { return TXT[lang][k]; };
-    var MARK = '<svg class="av-mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6C17 6 6 16 6 29c0 7 3 13 9 17l-3 12 13-7c2 .5 4 .7 7 .7 15 0 26-10 26-22.7S47 6 32 6z" fill="#1F8A70"/><text x="32" y="40" font-size="26" font-family="Bricolage Grotesque, Arial" font-weight="800" text-anchor="middle" fill="#C9F27B">a</text></svg>';
+    var MARK = '<img class="av-mark" src="' + ((document.querySelector('[data-chat-panel]') || {getAttribute: function () { return 'img/mark.png'; }}).getAttribute('data-mark') || 'img/mark.png') + '" alt="" width="160" height="111" />';
     var esc = function (s) {
         return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
             return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];

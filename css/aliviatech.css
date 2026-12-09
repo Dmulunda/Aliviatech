@@ -248,3 +248,8 @@ button:disabled { opacity: .6; cursor: default; }
 .av-top > .av-brand { flex: 1 1 0; min-width: 0; }
 .av-top > .av-lang { flex: none; }
 @media (min-width: 900px) { .av-top > .av-brand { flex: 0 1 auto; } }
+
+/* Aliviatech logo (AT mark + name) */
+.av-logo { display: block; height: 44px; width: auto; max-width: 100%; }
+@media (min-width: 900px) { .av-logo { height: 50px; } }
+img.av-mark { object-fit: contain; }

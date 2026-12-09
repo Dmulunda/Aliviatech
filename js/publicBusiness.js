@@ -137,7 +137,8 @@ const tx = (k) => TXT[lang][k] ?? TXT.fr[k] ?? k;
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const reducedMotion = () => window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
 
-const MARK = '<svg class="av-mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6C17 6 6 16 6 29c0 7 3 13 9 17l-3 12 13-7c2 .5 4 .7 7 .7 15 0 26-10 26-22.7S47 6 32 6z" fill="#1F8A70"/><text x="32" y="40" font-size="26" font-family="Bricolage Grotesque, Arial" font-weight="800" text-anchor="middle" fill="#C9F27B">a</text></svg>';
+const MARK = '<img class="av-mark" src="img/mark.png" alt="" width="160" height="111" />';
+const LOGO = '<img class="av-logo" src="img/logo.png" alt="Aliviatech" width="983" height="220" />';
 const ICONS = {
   web: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2.5"/><path d="M3 8.5h18M7.5 21h9M12 18v3"/></svg>',
   app: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>',
@@ -159,7 +160,7 @@ function render() {
   root.innerHTML = `
     <div class="av-wrap">
       <header class="av-top">
-        <a class="av-brand" href="#top" aria-label="AliviaTech">${MARK}<span class="av-brand-text"><span class="av-word">AliviaTech</span><span class="av-slogan">${esc(tx('slogan'))}</span></span></a>
+        <a class="av-brand" href="#top" aria-label="Aliviatech">${LOGO}</a>
         <nav class="av-menu" aria-label="Menu">
           ${MENU[lang].map(([href, label]) => `<a href="${href}">${esc(label)}</a>`).join('')}
         </nav>
