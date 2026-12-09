@@ -11,8 +11,8 @@
 .av-menu a[aria-current="page"] { background: var(--ink); color: var(--fog); }
 
 /* ---------- hero with photo ---------- */
-.pg-hero { display: grid; gap: 36px; padding: 24px 0 64px; align-items: center; }
-@media (min-width: 900px) { .pg-hero { grid-template-columns: 1.05fr 0.95fr; gap: 56px; padding: 40px 0 96px; } }
+.pg-hero { display: grid; gap: 36px; padding-top: 24px; padding-bottom: 64px; align-items: center; }
+@media (min-width: 900px) { .pg-hero { grid-template-columns: 1.05fr 0.95fr; gap: 56px; padding-top: 40px; padding-bottom: 96px; } }
 .pg-hero .av-h1 { max-width: 12ch; }
 .pg-eyebrow {
   display: inline-block; margin: 0 0 18px; padding: 5px 14px; border-radius: 999px;
